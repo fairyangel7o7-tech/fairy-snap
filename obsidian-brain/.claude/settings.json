@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Read",
+      "Write",
+      "Edit",
+      "Glob",
+      "Grep",
+      "Bash(date:*)",
+      "Bash(node .claude/scripts/vault-stats.mjs:*)"
+    ],
+    "deny": [
+      "Bash(rm:*)",
+      "Read(./.obsidian/**)",
+      "Write(./.obsidian/**)"
+    ]
+  }
+}

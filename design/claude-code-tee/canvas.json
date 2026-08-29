@@ -1,9 +1,10 @@
 {
   "artboards": [
-    { "file": "Main.dc.html",    "x": 0,    "y": 0, "w": 1660, "h": 1000, "title": "Albert — crew issue", "page": "page-1" },
-    { "file": "Session.dc.html", "x": 0,    "y": 0, "w": 1660, "h": 1000, "title": "01 — Session",        "page": "page-2" },
-    { "file": "Diff.dc.html",    "x": 1760, "y": 0, "w": 1660, "h": 1000, "title": "02 — Diff",           "page": "page-2" },
-    { "file": "Prompt.dc.html",  "x": 3520, "y": 0, "w": 1660, "h": 1000, "title": "03 — Prompt",         "page": "page-2" }
+    { "file": "Main.dc.html",      "x": 0,    "y": 0, "w": 1660, "h": 1000, "title": "Albert — backend engineer",  "page": "page-1" },
+    { "file": "Architect.dc.html", "x": 1760, "y": 0, "w": 1660, "h": 1000, "title": "Albert — solution architect", "page": "page-1" },
+    { "file": "Session.dc.html",   "x": 0,    "y": 0, "w": 1660, "h": 1000, "title": "01 — Session",                "page": "page-2" },
+    { "file": "Diff.dc.html",      "x": 1760, "y": 0, "w": 1660, "h": 1000, "title": "02 — Diff",                   "page": "page-2" },
+    { "file": "Prompt.dc.html",    "x": 3520, "y": 0, "w": 1660, "h": 1000, "title": "03 — Prompt",                 "page": "page-2" }
   ],
   "pages": [
     { "id": "page-1", "name": "Albert" },
@@ -13,17 +14,17 @@
     {
       "id": "brief",
       "x": 0,
-      "y": -240,
-      "w": 660,
+      "y": -250,
+      "w": 700,
       "page": "page-1",
-      "text": "Служебная экипировка: спереди — нашивка «ANTHROPIC CLAUDE / ALBERT», сзади — должность и ранг допуска.\nЧип Garment меняет цвет изделия: Slate / Vintage black / Natural.\nАртворк оригинальный, неофициальный концепт — логотипы Anthropic не воспроизводятся.",
+      "text": "Служебная экипировка: спереди — знак и нашивка «ANTHROPIC CLAUDE / ALBERT», сзади — должность и ранг допуска.\nДва варианта должности на одном и том же переде и в том же посадочном месте принта.\nЧип Garment меняет цвет изделия: Slate / Vintage black / Natural.\nАртворк оригинальный, неофициальный концепт — логотипы Anthropic не воспроизводятся.",
       "kind": "note"
     },
     {
       "id": "note-directions",
       "x": 0,
-      "y": -240,
-      "w": 660,
+      "y": -250,
+      "w": 700,
       "page": "page-2",
       "text": "Три ранних направления принта — каждое фронт и спина. Оставлены для сравнения.",
       "kind": "note"

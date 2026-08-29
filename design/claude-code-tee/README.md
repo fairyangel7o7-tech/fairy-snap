@@ -13,6 +13,7 @@ Page 1 — **Albert** (the deliverable):
 | File | Front | Back |
 | --- | --- | --- |
 | `Main.dc.html` | left-chest patch: crew mark + `ANTHROPIC CLAUDE` over `ALBERT` | `BACKEND ENGINEER` with a `PERMISSION RANK` chip, inside corner registration marks |
+| `Architect.dc.html` | identical front | `SOLUTION ARCHITECT`, same print box and placement, role line set smaller to fill the width |
 
 Page 2 — **Directions** (earlier exploration, kept for comparison):
 
@@ -38,7 +39,7 @@ node "<design skill base>/seed-canvas.mjs" \
   --template "<design skill base>/payload.template.html" \
   --out claude-code-engineer-tee.html \
   --title "Claude Code Engineer Tee" \
-  --artboard Main.dc.html --artboard Session.dc.html \
+  --artboard Main.dc.html --artboard Architect.dc.html --artboard Session.dc.html \
   --artboard Diff.dc.html --artboard Prompt.dc.html \
   --canvas canvas.json
 ```

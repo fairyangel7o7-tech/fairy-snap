@@ -2,7 +2,9 @@
 
 Unofficial concept artwork for a developer t-shirt. Original graphics only;
 no Anthropic logo, wordmark or brand assets are reproduced. "Claude Code" and
-"Anthropic Claude" appear as set type, not as reproduced marks.
+"Anthropic Claude" appear as set type, not as reproduced marks. The chest mark
+(corner brackets around a block cursor) is original to this design and echoes
+the back print’s registration frame.
 
 ## Artboards
 
@@ -10,7 +12,7 @@ Page 1 — **Albert** (the deliverable):
 
 | File | Front | Back |
 | --- | --- | --- |
-| `Main.dc.html` | left-chest patch: `ANTHROPIC CLAUDE` over `ALBERT` | `BACKEND ENGINEER` with a `PERMISSION RANK` chip, inside corner registration marks |
+| `Main.dc.html` | left-chest patch: crew mark + `ANTHROPIC CLAUDE` over `ALBERT` | `BACKEND ENGINEER` with a `PERMISSION RANK` chip, inside corner registration marks |
 
 Page 2 — **Directions** (earlier exploration, kept for comparison):
 

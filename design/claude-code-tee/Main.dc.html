@@ -18,8 +18,8 @@
 
   <div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 40px;">
     <div style="display: flex; flex-direction: column; gap: 8px;">
-      <div style="font-size: 13px; font-weight: 600; letter-spacing: 0.28em; color: #E9A94A;">01</div>
-      <div style="font-family: 'Space Grotesk', 'Helvetica Neue', Arial, sans-serif; font-size: 38px; font-weight: 700; letter-spacing: 0.05em; color: #F1ECE4; line-height: 1;">SESSION</div>
+      <div style="font-size: 13px; font-weight: 600; letter-spacing: 0.28em; color: #E9A94A;">PERSONNEL</div>
+      <div style="font-family: 'Space Grotesk', 'Helvetica Neue', Arial, sans-serif; font-size: 38px; font-weight: 700; letter-spacing: 0.05em; color: #F1ECE4; line-height: 1;">ALBERT</div>
     </div>
     <div style="display: flex; flex-direction: column; gap: 8px; align-items: flex-end; text-align: right;">
       <div style="font-size: 13px; font-weight: 500; letter-spacing: 0.12em; color: #F1ECE4;">{{g.name}}</div>
@@ -27,7 +27,7 @@
     </div>
   </div>
 
-  <div style="margin-top: 14px; font-size: 12px; letter-spacing: 0.06em; color: #7C766D;">the agent loop, printed as a ledger — reads across a room; the front stays deliberately quiet</div>
+  <div style="margin-top: 14px; font-size: 12px; letter-spacing: 0.06em; color: #7C766D;">crew-issue register — identifies you from behind at ten paces; personalised, so it is a one-off rather than a print run</div>
 
   <div style="margin-top: 22px; height: 1px; background: #2A2825;"></div>
 
@@ -47,14 +47,15 @@
           <path d="M 155 14 C 158 52, 262 52, 265 14 Z" fill="{{g.neck}}"></path>
           <path d="M 155 14 C 158 52, 262 52, 265 14" fill="none" stroke="{{g.seam}}" stroke-width="6" stroke-linecap="round"></path>
         </svg>
-        <div style="position: absolute; left: 393px; top: 176px; display: flex; align-items: center; gap: 7px;">
-          <div style="width: 9px; height: 17px; background: {{g.accent}};"></div>
-          <div style="font-size: 13px; font-weight: 600; letter-spacing: 0.04em; color: {{g.ink}};">claude code</div>
+        <div style="position: absolute; left: 393px; top: 172px; width: 112px; display: flex; flex-direction: column; gap: 5px;">
+          <div style="font-size: 8px; font-weight: 500; letter-spacing: 0.22em; color: {{g.accent}};">ANTHROPIC CLAUDE</div>
+          <div style="height: 1px; background: {{g.ink}};"></div>
+          <div style="font-family: 'Space Grotesk', 'Helvetica Neue', Arial, sans-serif; font-size: 24px; font-weight: 700; letter-spacing: 0.02em; line-height: 1; color: {{g.ink}};">ALBERT</div>
         </div>
       </div>
       <div style="display: flex; flex-direction: column; gap: 5px; align-items: center;">
         <div style="font-size: 12px; font-weight: 600; letter-spacing: 0.22em; color: #F1ECE4;">FRONT</div>
-        <div style="font-size: 12px; letter-spacing: 0.06em; color: #7C766D;">left chest · 130 × 22 mm · 2 colour</div>
+        <div style="font-size: 12px; letter-spacing: 0.06em; color: #7C766D;">left chest · 145 × 60 mm · 2 colour</div>
       </div>
     </div>
 
@@ -73,34 +74,37 @@
           <path d="M 155 14 C 158 34, 262 34, 265 14" fill="none" stroke="{{g.seam}}" stroke-width="6" stroke-linecap="round"></path>
         </svg>
         <div style="position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center;">
-          <div style="margin-top: 160px; width: 196px; display: flex; flex-direction: column; gap: 16px;">
-            <div style="display: flex; gap: 14px; align-items: stretch;">
-              <svg viewBox="0 0 46 199" style="width: 46px; height: 199px; flex: none; display: block;">
-                <path d="M 42 174 L 22 174 C 11 174, 7 168, 7 158 L 7 41 C 7 31, 11 25, 22 25 L 35 25" fill="none" stroke="{{g.accent}}" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"></path>
-                <path d="M 28 18 L 39 25 L 28 32" fill="none" stroke="{{g.accent}}" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"></path>
-              </svg>
-              <div style="font-family: 'Space Grotesk', 'Helvetica Neue', Arial, sans-serif; font-size: 54px; font-weight: 700; line-height: 0.92; letter-spacing: 0.01em; display: flex; flex-direction: column;">
-                <div style="color: {{g.ink}};">READ</div>
-                <div style="color: {{g.ink}};">EDIT</div>
-                <div style="color: {{g.ink}};">TEST</div>
-                <div style="color: {{g.accent}};">SHIP</div>
+          <div style="margin-top: 150px; position: relative; width: 232px; box-sizing: border-box; padding: 18px;">
+            <svg viewBox="0 0 232 181" style="position: absolute; inset: 0; width: 100%; height: 100%; display: block;">
+              <path d="M 1 16 L 1 1 L 16 1" fill="none" stroke="{{g.accent}}" stroke-width="2"></path>
+              <path d="M 216 1 L 231 1 L 231 16" fill="none" stroke="{{g.accent}}" stroke-width="2"></path>
+              <path d="M 1 165 L 1 180 L 16 180" fill="none" stroke="{{g.accent}}" stroke-width="2"></path>
+              <path d="M 231 165 L 231 180 L 216 180" fill="none" stroke="{{g.accent}}" stroke-width="2"></path>
+            </svg>
+            <div style="position: relative; display: flex; flex-direction: column;">
+              <div style="font-family: 'Space Grotesk', 'Helvetica Neue', Arial, sans-serif; font-size: 39px; font-weight: 700; letter-spacing: 0.01em; line-height: 0.94; white-space: nowrap; color: {{g.ink}};">BACKEND</div>
+              <div style="font-family: 'Space Grotesk', 'Helvetica Neue', Arial, sans-serif; font-size: 39px; font-weight: 700; letter-spacing: 0.01em; line-height: 0.94; white-space: nowrap; color: {{g.ink}};">ENGINEER</div>
+              <div style="height: 2px; background: {{g.ink}}; margin: 13px 0;"></div>
+              <div style="display: flex; align-items: center; justify-content: space-between; gap: 14px;">
+                <div style="font-size: 12px; font-weight: 500; letter-spacing: 0.16em; color: {{g.ink}};">PERMISSION RANK</div>
+                <div style="width: 44px; height: 44px; flex: none; background: {{g.accent}}; display: flex; align-items: center; justify-content: center;">
+                  <div style="font-family: 'Space Grotesk', 'Helvetica Neue', Arial, sans-serif; font-size: 29px; font-weight: 700; line-height: 1; color: {{g.body}};">B</div>
+                </div>
               </div>
             </div>
-            <div style="height: 1.5px; background: {{g.ink}};"></div>
-            <div style="font-size: 13px; font-weight: 500; letter-spacing: 0.18em; color: {{g.ink}}; text-align: center;">tools, in a loop</div>
           </div>
         </div>
       </div>
       <div style="display: flex; flex-direction: column; gap: 5px; align-items: center;">
         <div style="font-size: 12px; font-weight: 600; letter-spacing: 0.22em; color: #F1ECE4;">BACK</div>
-        <div style="font-size: 12px; letter-spacing: 0.06em; color: #7C766D;">centred · 255 × 305 mm · 2 colour</div>
+        <div style="font-size: 12px; letter-spacing: 0.06em; color: #7C766D;">centred · 305 × 238 mm · 2 colour</div>
       </div>
     </div>
 
   </div>
 </div>
 </x-dc>
-<script data-dc-script data-props='{"garment":{"editor":"enum","default":"Vintage black","options":["Vintage black","Natural","Slate"],"tsType":"string"},"$preview":{"width":1660,"height":1000}}'>
+<script data-dc-script data-props='{"garment":{"editor":"enum","default":"Slate","options":["Vintage black","Natural","Slate"],"tsType":"string"},"$preview":{"width":1660,"height":1000}}'>
 class Component extends DCLogic {
   renderVals() {
     const G = {
@@ -108,7 +112,7 @@ class Component extends DCLogic {
       'Natural':       { name: 'Natural',       body: '#E0D9CB', neck: '#CEC6B5', seam: '#C4BBA8', edge: '#B6AC98', ink: '#201E1A', accent: '#B4611A' },
       'Slate':         { name: 'Slate',         body: '#4B515A', neck: '#3E434B', seam: '#5E656E', edge: '#69707A', ink: '#F0F2F4', accent: '#F0B45C' }
     };
-    return { g: G[this.props.garment] || G['Vintage black'] };
+    return { g: G[this.props.garment] || G['Slate'] };
   }
 }
 </script>

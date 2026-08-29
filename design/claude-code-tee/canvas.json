@@ -1,0 +1,17 @@
+{
+  "artboards": [
+    { "file": "Main.dc.html",   "x": 0,    "y": 0, "w": 1660, "h": 1000, "title": "01 — Session" },
+    { "file": "Diff.dc.html",   "x": 1760, "y": 0, "w": 1660, "h": 1000, "title": "02 — Diff" },
+    { "file": "Prompt.dc.html", "x": 3520, "y": 0, "w": 1660, "h": 1000, "title": "03 — Prompt" }
+  ],
+  "annotations": [
+    {
+      "id": "brief",
+      "x": 0,
+      "y": -230,
+      "w": 640,
+      "text": "Три направления принта, каждое — фронт и спина.\nЧип Garment над артбордом меняет цвет изделия: Vintage black / Natural / Slate.\nАртворк оригинальный, неофициальный концепт — логотипы Anthropic не воспроизводятся."
+    }
+  ],
+  "launch": { "view": "canvas" }
+}

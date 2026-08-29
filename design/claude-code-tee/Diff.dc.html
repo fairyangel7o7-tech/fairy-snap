@@ -1,0 +1,115 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap">
+  <style>
+    body { margin: 0; }
+    a { color: #E9A94A; } a:hover { color: #C98A2E; }
+  </style>
+</helmet>
+
+<div style="width: 1660px; height: 1000px; box-sizing: border-box; padding: 56px; background: #100F0E; font-family: 'IBM Plex Mono', ui-monospace, 'SF Mono', Menlo, monospace; display: flex; flex-direction: column;">
+
+  <div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 40px;">
+    <div style="display: flex; flex-direction: column; gap: 8px;">
+      <div style="font-size: 13px; font-weight: 600; letter-spacing: 0.28em; color: #E9A94A;">02</div>
+      <div style="font-family: 'Space Grotesk', 'Helvetica Neue', Arial, sans-serif; font-size: 38px; font-weight: 700; letter-spacing: 0.05em; color: #F1ECE4; line-height: 1;">DIFF</div>
+    </div>
+    <div style="display: flex; flex-direction: column; gap: 8px; align-items: flex-end; text-align: right;">
+      <div style="font-size: 13px; font-weight: 500; letter-spacing: 0.12em; color: #F1ECE4;">{{g.name}}</div>
+      <div style="font-size: 12px; letter-spacing: 0.1em; color: #7C766D;">2-colour screen print</div>
+    </div>
+  </div>
+
+  <div style="margin-top: 14px; font-size: 12px; letter-spacing: 0.06em; color: #7C766D;">one joke, told properly, on the front — funniest up close; almost nothing across a room</div>
+
+  <div style="margin-top: 22px; height: 1px; background: #2A2825;"></div>
+
+  <div style="margin-top: 34px; display: flex; justify-content: center; gap: 72px;">
+
+    <div style="display: flex; flex-direction: column; gap: 22px; align-items: center;">
+      <div style="position: relative; width: 720px;">
+        <svg viewBox="0 0 420 372" style="display: block; width: 100%; height: auto;">
+          <path d="M 80 44 C 46 55, 20 74, 14 98 C 16 122, 22 148, 26 168 L 72 192 L 98 155 C 92 118, 86 78, 80 44 Z" fill="{{g.body}}" stroke="{{g.edge}}" stroke-width="1.5" stroke-linejoin="round"></path>
+          <path d="M 340 44 C 374 55, 400 74, 406 98 C 404 122, 398 148, 394 168 L 348 192 L 322 155 C 328 118, 334 78, 340 44 Z" fill="{{g.body}}" stroke="{{g.edge}}" stroke-width="1.5" stroke-linejoin="round"></path>
+          <path d="M 155 14 C 190 8, 230 8, 265 14 L 340 44 C 334 78, 328 118, 322 155 L 320 336 C 320 346, 311 352, 298 352 L 122 352 C 109 352, 100 346, 100 336 L 98 155 C 92 118, 86 78, 80 44 Z" fill="{{g.body}}" stroke="{{g.edge}}" stroke-width="1.5" stroke-linejoin="round"></path>
+          <path d="M 340 44 C 334 78, 328 118, 322 155" fill="none" stroke="{{g.seam}}" stroke-width="1.5"></path>
+          <path d="M 80 44 C 86 78, 92 118, 98 155" fill="none" stroke="{{g.seam}}" stroke-width="1.5"></path>
+          <path d="M 30 160 L 76 184" fill="none" stroke="{{g.seam}}" stroke-width="1.5"></path>
+          <path d="M 390 160 L 344 184" fill="none" stroke="{{g.seam}}" stroke-width="1.5"></path>
+          <path d="M 101 334 L 319 334" fill="none" stroke="{{g.seam}}" stroke-width="1.5"></path>
+          <path d="M 155 14 C 158 52, 262 52, 265 14 Z" fill="{{g.neck}}"></path>
+          <path d="M 155 14 C 158 52, 262 52, 265 14" fill="none" stroke="{{g.seam}}" stroke-width="6" stroke-linecap="round"></path>
+        </svg>
+        <div style="position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center;">
+          <div style="margin-top: 218px; width: 212px; display: flex; flex-direction: column;">
+            <div style="font-size: 11px; letter-spacing: 0.02em; color: {{g.ink}}; line-height: 1.5;">--- a/TODO.md</div>
+            <div style="font-size: 11px; letter-spacing: 0.02em; color: {{g.ink}}; line-height: 1.5;">+++ b/TODO.md</div>
+            <div style="font-size: 11px; letter-spacing: 0.02em; color: {{g.accent}}; line-height: 1.5; margin-bottom: 10px;">@@ -1,4 +1,1 @@</div>
+            <div style="font-size: 16px; letter-spacing: 0.01em; color: {{g.ink}}; line-height: 1.62;">- fix the flaky test</div>
+            <div style="font-size: 16px; letter-spacing: 0.01em; color: {{g.ink}}; line-height: 1.62;">- update the docs</div>
+            <div style="font-size: 16px; letter-spacing: 0.01em; color: {{g.ink}}; line-height: 1.62;">- bump the deps</div>
+            <div style="font-size: 16px; letter-spacing: 0.01em; color: {{g.ink}}; line-height: 1.62;">- write the migration</div>
+            <div style="display: flex; align-items: center; gap: 7px; margin-top: 4px;">
+              <div style="font-size: 16px; font-weight: 600; letter-spacing: 0.01em; color: {{g.accent}}; line-height: 1.62;">+ claude</div>
+              <div style="width: 8px; height: 17px; background: {{g.accent}};"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 5px; align-items: center;">
+        <div style="font-size: 12px; font-weight: 600; letter-spacing: 0.22em; color: #F1ECE4;">FRONT</div>
+        <div style="font-size: 12px; letter-spacing: 0.06em; color: #7C766D;">centre chest · 275 × 250 mm · 2 colour</div>
+      </div>
+    </div>
+
+    <div style="display: flex; flex-direction: column; gap: 22px; align-items: center;">
+      <div style="position: relative; width: 720px;">
+        <svg viewBox="0 0 420 372" style="display: block; width: 100%; height: auto;">
+          <path d="M 80 44 C 46 55, 20 74, 14 98 C 16 122, 22 148, 26 168 L 72 192 L 98 155 C 92 118, 86 78, 80 44 Z" fill="{{g.body}}" stroke="{{g.edge}}" stroke-width="1.5" stroke-linejoin="round"></path>
+          <path d="M 340 44 C 374 55, 400 74, 406 98 C 404 122, 398 148, 394 168 L 348 192 L 322 155 C 328 118, 334 78, 340 44 Z" fill="{{g.body}}" stroke="{{g.edge}}" stroke-width="1.5" stroke-linejoin="round"></path>
+          <path d="M 155 14 C 190 8, 230 8, 265 14 L 340 44 C 334 78, 328 118, 322 155 L 320 336 C 320 346, 311 352, 298 352 L 122 352 C 109 352, 100 346, 100 336 L 98 155 C 92 118, 86 78, 80 44 Z" fill="{{g.body}}" stroke="{{g.edge}}" stroke-width="1.5" stroke-linejoin="round"></path>
+          <path d="M 340 44 C 334 78, 328 118, 322 155" fill="none" stroke="{{g.seam}}" stroke-width="1.5"></path>
+          <path d="M 80 44 C 86 78, 92 118, 98 155" fill="none" stroke="{{g.seam}}" stroke-width="1.5"></path>
+          <path d="M 30 160 L 76 184" fill="none" stroke="{{g.seam}}" stroke-width="1.5"></path>
+          <path d="M 390 160 L 344 184" fill="none" stroke="{{g.seam}}" stroke-width="1.5"></path>
+          <path d="M 101 334 L 319 334" fill="none" stroke="{{g.seam}}" stroke-width="1.5"></path>
+          <path d="M 155 14 C 158 34, 262 34, 265 14 Z" fill="{{g.neck}}"></path>
+          <path d="M 155 14 C 158 34, 262 34, 265 14" fill="none" stroke="{{g.seam}}" stroke-width="6" stroke-linecap="round"></path>
+        </svg>
+        <div style="position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center;">
+          <div style="margin-top: 150px; width: 256px; display: flex; flex-direction: column; align-items: center; gap: 2px; font-family: 'Space Grotesk', 'Helvetica Neue', Arial, sans-serif;">
+            <div style="font-size: 32px; font-weight: 700; letter-spacing: 0.01em; line-height: 1.06; white-space: nowrap; color: {{g.ink}};">ALWAYS READ</div>
+            <div style="font-size: 32px; font-weight: 700; letter-spacing: 0.01em; line-height: 1.06; white-space: nowrap; color: {{g.ink}};">THE DIFF.</div>
+          </div>
+        </div>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 5px; align-items: center;">
+        <div style="font-size: 12px; font-weight: 600; letter-spacing: 0.22em; color: #F1ECE4;">BACK</div>
+        <div style="font-size: 12px; letter-spacing: 0.06em; color: #7C766D;">shoulder blades · 285 × 90 mm · 1 colour</div>
+      </div>
+    </div>
+
+  </div>
+</div>
+</x-dc>
+<script data-dc-script data-props='{"garment":{"editor":"enum","default":"Natural","options":["Vintage black","Natural","Slate"],"tsType":"string"},"$preview":{"width":1660,"height":1000}}'>
+class Component extends DCLogic {
+  renderVals() {
+    const G = {
+      'Vintage black': { name: 'Vintage black', body: '#1E1C1A', neck: '#151412', seam: '#332F2B', edge: '#3D3833', ink: '#F1ECE4', accent: '#E9A94A' },
+      'Natural':       { name: 'Natural',       body: '#E0D9CB', neck: '#CEC6B5', seam: '#C4BBA8', edge: '#B6AC98', ink: '#201E1A', accent: '#B4611A' },
+      'Slate':         { name: 'Slate',         body: '#4B515A', neck: '#3E434B', seam: '#5E656E', edge: '#69707A', ink: '#F0F2F4', accent: '#F0B45C' }
+    };
+    return { g: G[this.props.garment] || G['Natural'] };
+  }
+}
+</script>
+</body>
+</html>
